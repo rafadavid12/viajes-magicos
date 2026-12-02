@@ -13,6 +13,10 @@ Browse destinations and travel packages, create an account, and manage
 your trips and profile. Payments are processed with Stripe, and
 authentication and data run on Firebase.
 
+## Live demo
+
+https://viajes-magicos.vercel.app
+
 ## Features
 
 - Browse destinations and travel packages
